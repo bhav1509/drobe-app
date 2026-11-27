@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DROBE: your wardrobe, catalogued</title>
+<meta name="description" content="DROBE is a personal wardrobe app for iPhone. It catalogues the clothes, shoes and bags you own and helps you plan outfits and shop wisely.">
+<style>
+  :root { --ink: #161616; --muted: #5c5c5c; --line: #e4e4e4; --tile: #ededed; --bg: #fafafa; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         color: var(--ink); background: var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+  .brand { font-weight: 800; letter-spacing: .32em; font-size: 15px; }
+  h1 { font-size: 40px; line-height: 1.15; margin: 28px 0 16px; letter-spacing: -.01em; }
+  .lede { font-size: 20px; color: var(--muted); margin: 0 0 40px; }
+  h2 { font-size: 13px; letter-spacing: .18em; text-transform: uppercase; margin: 48px 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px 18px 16px; }
+  .card b { display: block; margin-bottom: 4px; }
+  .card span { color: var(--muted); font-size: 15px; }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 6px 0; }
+  .note { background: var(--tile); border-radius: 16px; padding: 18px 20px; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">DROBE</div>
+  <h1>Your wardrobe, catalogued.</h1>
+  <p class="lede">DROBE is a personal wardrobe app for iPhone. Photograph the clothes, shoes and bags you own, and DROBE
+    turns them into a tidy digital wardrobe you can plan outfits from, track what you wear and shop wisely.</p>
+
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><b>Catalogue</b><span>Take a photo of a garment and DROBE cuts it out from the background,
+      on the phone, and files it by category and colour.</span></div>
+    <div class="card"><b>Outfits &amp; history</b><span>Combine pieces into outfits, import photos of outfits you've
+      worn, and see what you actually wear.</span></div>
+    <div class="card"><b>Great to add</b><span>Spots the gaps in your wardrobe, such as the basics that would go with
+      most of what you already own.</span></div>
+    <div class="card"><b>Should I buy this?</b><span>Check an item from a shop before buying: what it goes with, and
+      whether you already own something like it.</span></div>
+  </div>
+
+  <h2>How DROBE uses AI</h2>
+  <p>To describe a garment accurately, DROBE sends the garment's cut-out image to Claude, an AI model by Anthropic,
+    through Amazon Bedrock. Claude suggests the category, type, colours and a short description, such as
+    "Blue straight-leg jeans". The user reviews and can edit every suggestion before it's saved.</p>
+  <div class="note">
+    <ul>
+      <li>Only the cut-out of the item is sent: never a photo of a person, and faces are never sent.</li>
+      <li>Photos of you (outfit photos) stay on your phone and are never uploaded.</li>
+      <li>AI descriptions are opt-in and can be switched off at any time.</li>
+      <li>No automated decisions are made about people.</li>
+    </ul>
+  </div>
+
+  <h2>Status</h2>
+  <p>DROBE is an independent project in active development, used privately for now.</p>
+
+  <footer>DROBE &middot; built by <a href="https://github.com/bhav1509">bhav1509</a></footer>
+</main>
+</body>
+</html>
